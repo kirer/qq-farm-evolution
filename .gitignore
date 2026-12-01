@@ -37,3 +37,4 @@ private-config.json
 *.key
 *.p12
 *.pfx
+rust/target
