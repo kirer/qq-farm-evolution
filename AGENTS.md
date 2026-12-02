@@ -1,3 +1,5 @@
+> **[agent 分支 Rust MCP / Skills 维护入口]**：当处于 `agent` 分支、涉及 `rust/` 目录、MCP/Skills 或跟进上游 `main` 同步 Rust 时，**必须先阅读 [rust/AGENTS.md](rust/AGENTS.md)** 并运行 `bash rust/scripts/check-upstream-sync.sh`。
+
 # QQ Farm Bot：AI 安装与仓库约定
 
 本文件供能够操作终端和文件的 AI 助手使用。用户请求安装、部署或升级时，按下方流程实际完成工作；仅请求解释、修改代码或文档时，不在当前机器启动安装。
